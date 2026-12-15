@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+research/
+test-output/
+*.spec.bak
+build*/
+dist*/
+release*/
+*.zip
+*.zip.tmp
+*.py[cod]

@@ -1,0 +1,2 @@
+Original synthetic evaluation maps and authored ground truth: CC0 1.0 Universal.
+The painted_synthetic image is a procedural texture stress test, not a real artist-painted map.
