@@ -11,7 +11,7 @@ are redistributed. The synthetic maps in resources were generated for this app.
 | Qt | bundled by PySide6 | LGPL-3.0 / GPL-3.0 or commercial; https://download.qt.io/official_releases/qt/ |
 | PyMuPDF / MuPDF | 1.28.2 / bundled | AGPL-3.0 or commercial; https://github.com/pymupdf/PyMuPDF and https://mupdf.com/ |
 | OpenCV | 5.0.0.93 Python distribution | Apache-2.0; https://github.com/opencv/opencv-python |
-| Pillow | 12.3.0 | MIT-CMU; https://github.com/python-pillow/Pillow |
+| Pillow | 13.0.0 | MIT-CMU; https://github.com/python-pillow/Pillow |
 | NumPy | 2.5.3 | BSD-3-Clause; https://github.com/numpy/numpy |
 | PyInstaller | 6.22.2 | GPL-2.0-or-later with bootloader distribution exception; https://pyinstaller.org/ |
 
